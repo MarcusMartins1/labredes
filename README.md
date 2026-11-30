@@ -48,8 +48,8 @@ Detalhes completos no [Projeto Lógico](docs/02-projeto-logico.md).
 
 ```bash
 # 1. Em um servidor Linux com Docker instalado:
-git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git verbaclara
-cd verbaclara/iac
+git clone https://github.com/MarcusMartins1/labredes.git labredes
+cd labredes/iac
 
 # 2. Configurar
 cp .env.example .env
