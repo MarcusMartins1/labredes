@@ -153,7 +153,7 @@ Política padrão: **negar tudo**. Somente os fluxos abaixo são explicitamente 
 
 ## 2.4 Arquitetura do serviço de software livre
 
-O VerbaClara é a versão comercializada do software livre **WYGIWYH** (gestão financeira, licença MIT), empacotado e configurado pela nossa equipe.
+O VerbaClara é a versão comercializada do software livre **WYGIWYH** (gestão financeira, licença GNU AGPL-3.0), empacotado e configurado pela nossa equipe.
 
 ### Pilha de software
 | Camada | Software livre | Versão sugerida | Função |

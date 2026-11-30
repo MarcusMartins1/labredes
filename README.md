@@ -7,7 +7,7 @@
 
 O **VerbaClara** é um serviço de gestão financeira para laboratórios e grupos de pesquisa que recebem verbas de agências de fomento (CNPq, CAPES, FAPITEC). Ele registra quanto foi recebido e onde cada valor foi gasto, por projeto e por rubrica, facilitando a prestação de contas ao financiador.
 
-O serviço é baseado no software livre **WYGIWYH** (licença MIT), instalado em um **servidor local** dentro da rede do cliente, com uma **demonstração na nuvem AWS** para avaliação antes da compra.
+O serviço é baseado no software livre **WYGIWYH** (licença AGPL-3.0), instalado em um **servidor local** dentro da rede do cliente, com uma **demonstração na nuvem AWS** para avaliação antes da compra.
 
 O projeto contempla a infraestrutura de rede completa para um laboratório com **10 estações de trabalho + 1 estação da coordenação**: rede segmentada em VLANs, firewall, cabeamento estruturado Cat6 e rack de 12U.
 
@@ -100,3 +100,7 @@ Passo a passo completo (AWS e laboratório) em [`iac/README.md`](iac/README.md).
 A página `landing-page/index.html` é publicada automaticamente no **GitHub Pages** pelo workflow [`.github/workflows/pages.yml`](.github/workflows/pages.yml) sempre que algo na pasta `/landing-page` é alterado.
 
 Para ativar (uma única vez): *Settings → Pages → Source: **GitHub Actions***. Depois, vá na aba **Actions** e execute o workflow "Publicar landing page". O endereço publicado aparece em *Settings → Pages*.
+
+## Licença e créditos
+
+O VerbaClara é o nome comercial do serviço de implantação, configuração e suporte. O software utilizado é o **WYGIWYH** (https://github.com/eitchtee/WYGIWYH), de Herculino Trotta, distribuído sob a licença **GNU AGPL-3.0**. O código do software não foi modificado: a personalização visual da demonstração é feita pelo Nginx, na entrega das páginas, e o código-fonte original continua disponível no repositório oficial.
