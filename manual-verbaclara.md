@@ -1,6 +1,6 @@
 # 📘 Manual Executivo: VerbaClara – Gestão de Recursos de Pesquisa
 
-> **Empresa Fornecedora:** [Seu Nome Sobrenome]  
+> **Empresa Fornecedora:** Marcus Martins
 > **Categoria do Serviço:** Gestão Financeira e Prestação de Contas  
 > **Modelo de Implantação:** Instalação Local (na infraestrutura do cliente) realizada pela nossa equipe
 
@@ -23,7 +23,7 @@ O **VerbaClara** é uma solução instalada diretamente na rede da sua institui�
 Diferente de sistemas que dependem de mensalidades em nuvem, o **VerbaClara** é implantado **dentro da sua instituição**, garantindo velocidade máxima na rede interna:
 
 1. **Aquisição dos Equipamentos:** Sua instituição providencia o computador/servidor local e os itens básicos listados na tabela abaixo.
-2. **Instalação Chave na Mão:** A equipe técnica da **[Seu Nome Sobrenome]** realiza toda a instalação do sistema, configuração de segurança, cadastro inicial das contas e projetos de pesquisa e treinamento dos usuários.
+2. **Instalação Chave na Mão:** A equipe técnica da **Marcus Martins** realiza toda a instalação do sistema, configuração de segurança, cadastro inicial das contas e projetos de pesquisa e treinamento dos usuários.
 3. **Acesso Interno Simplificado:** Após a instalação, coordenadores e equipe administrativa acessam o sistema pelo navegador de qualquer computador conectado à rede do laboratório (ou via acesso remoto seguro).
 
 ---
@@ -68,6 +68,6 @@ Antes de adquirir os equipamentos ou agendar a instalação local, você pode te
 
 ## 5. Suporte e Implantação
 
-* **Empresa Responsável:** [Seu Nome Sobrenome]
-* **Consultor Técnico:** [Seu Nome]
+* **Empresa Responsável:** Marcus Martins
+* **Consultor Técnico:** Marcus
 * **Prazo de Instalação Local:** 1 a 2 dias úteis após a entrega dos equipamentos na instituição
