@@ -84,11 +84,11 @@ Antes de adquirir os equipamentos ou agendar a instalação local, você pode te
 
 | # | Vídeo | Duração | Link |
 | :-: | :--- | :-: | :--- |
-| 1 | Primeiro acesso e visão geral do painel | 1 min | `[link do vídeo]` |
-| 2 | Cadastrando uma verba de pesquisa (conta e saldo inicial) | 1 min | `[link do vídeo]` |
-| 3 | Registrando gastos por rubrica | 1 min | `[link do vídeo]` |
-| 4 | Compras parceladas e despesas recorrentes | 1,5 min | `[link do vídeo]` |
-| 5 | Gerando a visão para prestação de contas | 1 min | `[link do vídeo]` |
+| 1 | Primeiro acesso e visão geral do painel | 1 min | [Assistir](https://drive.google.com/file/d/1yD4v5MJFJuokDBoW9rqYhaEPM-MQtt3i/view?usp=sharing) |
+| 2 | Cadastrando uma verba de pesquisa (conta e saldo inicial) | 1 min | [Assistir](https://drive.google.com/file/d/1TAg99eoacXtVCJ1Q9hXFiaSapAa2ZziT/view?usp=sharing) |
+| 3 | Registrando gastos por rubrica | 1 min | [Assistir](https://drive.google.com/file/d/1LD1J2zpA7GWCq7YEKF4wSIn-WQhmC6HD/view?usp=sharing) |
+| 4 | Compras parceladas e despesas recorrentes | 1,5 min | [Assistir](https://drive.google.com/file/d/1Fbi43DCtEFDjASddIMN6vrWaL0e7fi2T/view?usp=sharing) |
+| 5 | Gerando a visão para prestação de contas | 1 min | [Assistir](https://drive.google.com/file/d/1WO4YBD0rh04eCTiE4l8jIYuQLH4vDwXn/view?usp=sharing) |
 
 ---
 
